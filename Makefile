@@ -27,9 +27,9 @@ VERSIONS = 17-al2023 21-al2023 25-al2023
 ECR_MIRROR ?= 232933512461.dkr.ecr.eu-west-2.amazonaws.com/thirdparty/ecr-public
 
 # Base image pins with digests (Renovate bumps digests here, looking them up on public.ecr.aws)
-CORRETTO_17_AL2023 = $(ECR_MIRROR)/amazoncorretto/amazoncorretto:17.0.21-al2023@sha256:4f08536c6a8453c437c2fcd9e03fad5ab1721cc5a8b4b6d9f9c3c6e255e43a0d
-CORRETTO_21_AL2023 = $(ECR_MIRROR)/amazoncorretto/amazoncorretto:21.0.13-al2023@sha256:834cc450ce2294ee23b5ab05055130944381e1f0de83dd87cba08c3dda1048fb
-CORRETTO_25_AL2023 = $(ECR_MIRROR)/amazoncorretto/amazoncorretto:25.0.5-al2023@sha256:4c27c67a8c9c26d278c3a40b33c9d78a06bbb6498a6b2a401273bfccae0836d5
+CORRETTO_17_AL2023 = $(ECR_MIRROR)/amazoncorretto/amazoncorretto:17.0.21-al2023@sha256:a8b11dea252dd0a8652b22e9b4a819adb2c22bb7d8a45f3c5ee75501bbcab85b
+CORRETTO_21_AL2023 = $(ECR_MIRROR)/amazoncorretto/amazoncorretto:21.0.13-al2023@sha256:04bc56cd32266d6e5a4bd5a1605123cff1c1a29236a205a5649448eb96d94216
+CORRETTO_25_AL2023 = $(ECR_MIRROR)/amazoncorretto/amazoncorretto:25.0.5-al2023@sha256:a2d36076d03dfca2576dc1729bcf32a2de4223aa71946ae1f22f016749281ba3
 
 # Map version to base image (used when version= is set)
 base_image_17-al2023 = $(CORRETTO_17_AL2023)
